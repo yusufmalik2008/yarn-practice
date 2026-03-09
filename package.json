@@ -1,0 +1,15 @@
+{
+  "name": "yarn-practice",
+  "packageManager": "yarn@4.13.0",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "chromedriver": "^146.0.1",
+    "selenium-webdriver": "^4.41.0"
+  },
+  "scripts": {
+    "dev": "yarn node index.js",
+    "test": "yarn node index.js --test-selenium"
+  }
+}
