@@ -1,3 +1,5 @@
+// Yarn PNP loads from .pnp.cjs cache - no node_modules!
+
 const express = require('express');
 const {Builder, By, until} = require('selenium-webdriver');
 const chrome = require('selenium-webdriver/chrome');
